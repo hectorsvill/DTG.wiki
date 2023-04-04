@@ -1,4 +1,4 @@
-Here is the explanation of the `walkDir` and `walkDirJSON` functions in markdown format:
+Here is the explanation of the `walkDir` and `walkDirJSON`:
 
 ## walkDir
 
